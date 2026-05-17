@@ -1,0 +1,9 @@
+compiler:
+  solc:
+    version: 0.8.20
+    use_latest: false
+
+networks:
+  development:
+    gas_price: 1000000000
+    gas_limit: 6721975
